@@ -13,8 +13,8 @@ TARGET_KEYWORDS = ["CX-20"]
 #"https://www.toysrus.com.hk/zh-hk/10173908.html"
 #"https://fooklemodel.com/product-tag/pre-order/?_stockstatus=1",
 URLS = [
-    "https://www.hobbylandeshop.com/product-category/nproduct_booking",
-    "https://www.hobbylandeshop.com/product-category/takaratomy/beyblade%E9%99%80%E8%9E%BA",
+    #"https://www.hobbylandeshop.com/product-category/nproduct_booking",
+    #"https://www.hobbylandeshop.com/product-category/takaratomy/beyblade%E9%99%80%E8%9E%BA",
     "https://lastchancetoy.com/search?q=BeybladeX",
 ]
 
